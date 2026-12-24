@@ -36,7 +36,7 @@ Stand back and look at the base of the home from each side. Ask yourself these q
 
 - Two steel I-beams (the chassis) running the full length of the home
 - Stacked concrete blocks sitting on flat concrete pads on the ground, spaced every 4 to 10 feet under the I-beams — these are the piers
-- Or: pyramid-shaped steel jack stands with a threaded rod at the top, sitting on concrete pads
+- Or: pyramid-shaped steel piers (also called jack stands) with a threaded rod at the top, sitting on concrete pads
 - Steel straps running diagonally from the I-beams down to the ground at an angle — these connect to auger anchors screwed into the soil
 - Wooden shims or metal shims between the top of the pier and the bottom of the I-beam
 - Ground surface may be bare soil, gravel, or covered with a polyethylene vapor barrier
@@ -105,6 +105,18 @@ This is one of the most common sources of confusion. The key difference:
 
 - **Slab:** The concrete extends continuously under the entire home footprint. The home is anchored to it with embedded bolts or brackets. There is no accessible space underneath.
 - **Pier on pad:** Individual concrete pads are under each pier, but the rest of the ground between piers is bare soil or gravel. There is still an accessible crawlspace (even if it is very shallow).
+- **Steel piers on a slab:** The concrete is continuous, and there is still a crawlspace, because the home stands above the slab on piers. See the next section.
+
+### Steel piers on a slab: the one that looks like three types at once
+
+From outside, a masonry wall closes the perimeter, so it looks like a crawl space foundation. Underneath, the ground is one continuous slab, so it looks like slab-on-grade. The home stands on piers under the I-beams, so it looks like pier and anchor.
+
+Name it by how the load travels: the chassis rests on the piers, and the slab is their footing. Then check two things:
+
+- **Where the tie-downs go.** Braces or straps bolted to the concrete can be permanent anchorage. Straps to anchors screwed into the soil are not.
+- **What holds the home down.** Braces mainly stop sideways and end-to-end movement. Look for the kit's uplift rating or for vertical ties.
+
+The closest concept in HUD's guide is C4, "Mat slab w/isolated piers" (HUD-4930.3G, Appendix A). Labeled photos: [Example: steel piers on a slab](examples/steel-piers-on-slab.md).
 
 ---
 

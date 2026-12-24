@@ -8,6 +8,7 @@ This lane contains publishable material derived from the internal workflow. It i
 - Do not include case-specific data.
 - Do not include internal escalation heuristics that would be misleading without engineering context.
 - Prefer clear checklists, glossaries, and guide content over internal process jargon.
+- Photos only when the owner has cleared them for publication. No address, HUD label, serial number, face, or license plate. Location data removed. Publish a prepared copy, never the original file.
 
 ## Current assets
 
@@ -18,6 +19,7 @@ This lane contains publishable material derived from the internal workflow. It i
 - `inspector-verification-guide.md` — Pass/fail verification checklists organized by foundation type for field inspectors, site techs, and reviewing engineers.
 - `remote-evidence-checklist.md` — Checklist for clients and processors preparing a remote review evidence package.
 - `glossary.md` — Expanded glossary of HUD-specific manufactured home foundation terms, sourced from 24 CFR 3285.5 and the PFGMH.
+- `examples/` — Labeled photo examples, one page per foundation type. First one: `examples/steel-piers-on-slab.md`.
 - `calculator.md` — Link to the companion manufactured-home foundation calculator repo.
 - `crawlspace-trainer.html` — Interactive first-person 3D crawlspace training tool (pier-and-anchor system). Walk the underside of a double-wide, identify components, and run find-the-deficiency inspection drills.
 
@@ -30,3 +32,4 @@ The `diagrams/` folder contains standalone SVG cross-section illustrations:
 - `diagrams/crawl-space.svg` — Crawl space foundation cross section
 - `diagrams/slab-on-grade.svg` — Slab-on-grade foundation cross section
 - `diagrams/basement.svg` — Basement foundation cross section
+- `diagrams/steel-piers-on-slab.svg` — Steel piers on a slab, across the home and along it

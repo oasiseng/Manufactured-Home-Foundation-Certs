@@ -1,0 +1,64 @@
+case_id: CASE-2026-006
+intake_date: 2026-12-23
+classification: standard_manufactured_home
+property:
+  address_label: SITE-KY-006
+  city: Cedar Hollow
+  state: KY
+  parcel_reference: PARCEL-EXAMPLE-006
+  flood_zone_flag: false
+  slope_flag: false
+contacts:
+  client_name: Example Buyer
+  lender_name: Example Mortgage Company
+  appraiser_name: Example Appraisal Group
+  internal_owner: Intake Coordinator
+home:
+  manufacturer: Example Homes
+  model: Double Section 28x56
+  hud_label_present: true
+  install_year: 2024
+  movement_history_known: true
+evidence:
+  appraisal_report: missing
+  lender_property_summary: missing
+  exterior_photo_set: missing
+  foundation_photo_set: present
+  crawlspace_or_underside_photo_set: present
+  survey_or_site_plan: missing
+  manufacturer_or_installer_documents: missing
+  manufacturer_foundation_package: not_applicable
+  module_configuration_summary: not_applicable
+  additions_scope_notes: missing
+  underside_access_status: accessible
+review:
+  foundation_type_identification: clear
+  anchorage_visibility: partial
+  attached_accessory_present: false
+  addition_scope_affects_load_path: "no"
+  visible_settlement_or_rotation: false
+  drainage_or_erosion_concern: false
+  flood_or_slope_concern: false
+  suspected_unsupported_fill: false
+  lender_requires_site_visit: false
+  ahj_requires_site_visit: false
+  notes:
+    - Steel piers on one continuous slab, inside a masonry perimeter wall.
+    - Steel braces along and across the home are bolted to the slab. The top of the lateral brace is not visible.
+    - Pier label, brace kit label, slab thickness and wall-to-home connection are not visible.
+dispatch:
+  outcome: request_more_evidence
+  rationale:
+    - The property summary, exterior photos and additions notes are missing.
+    - Good underside photos do not replace the core package.
+  site_visit_priority: monitor
+  assigned_to: Processor Follow-Up
+deliverables:
+  requested:
+    - foundation_certification_letter
+  accessory_language_required: false
+  state_license_required: KY
+  final_letter_ready: false
+privacy:
+  sanitized_for_repo: true
+  source_materials_stored_outside_git: true

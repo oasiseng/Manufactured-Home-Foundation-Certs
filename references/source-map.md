@@ -8,6 +8,7 @@ This file ties the repo structure back to the source materials that informed it.
 | `public/foundation-type-identification.md` | MHRA Guide Ch. 3 (pier/anchor, crawl space, slab, basement descriptions and photos), 24 CFR 3285.303-3285.313, PFGMH permanent foundation definition | Layman-friendly field identification guide for determining which foundation type is present. |
 | `public/inspector-verification-guide.md` | 24 CFR 3285.6, 3285.102, 3285.202-204, 3285.301-315, 3285.401-406, PFGMH permanent foundation criteria | Pass/fail verification checklists organized by foundation type for field inspectors. |
 | `public/glossary.md` | 24 CFR 3285.5 (Definitions), PFGMH definitions, MHRA Guide Appendix A | Expanded glossary of HUD-specific foundation terms. |
+| `public/examples/steel-piers-on-slab.md` | HUD-4930.3G sections 100-1.C, 100-2, 602-2.A and Appendix A Table A-1 (C4), 24 CFR 3285.5, 3285.303, 3285.312, 24 CFR 203.43f, photos cleared by the owner | Labeled photo example for training and public education. |
 | `public/remote-evidence-checklist.md` | Internal evidence requirements and Oasis service page | Gives clients and processors a publishable checklist. |
 | `public/calculator.md` | Manufactured-home calculator repo | Links the public lane to the existing technical calculator. |
 | `ops/templates/engineer-letter-assembly-guide.md` | Local sample foundation letters in the workspace root | Captures the standardized letter family and its variables. |

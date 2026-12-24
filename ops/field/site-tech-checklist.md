@@ -37,7 +37,7 @@ If the foundation type is unclear, document what you see and note it as ambiguou
 ## Type-specific observations: pier and anchor
 
 - Photograph support system at multiple locations under the home.
-- Identify pier material: concrete block (CMU), steel jack stands, treated wood, or manufactured piers.
+- Identify pier material: concrete block (CMU), steel piers (jack stands), treated wood, or manufactured piers.
 - Note pier height: are single-stack block piers 36 inches or less? If taller, are they double-stacked?
 - Note pier spacing (estimate or measure at representative locations).
 - Photograph pier condition: plumb, intact, or tilted/cracked/displaced.

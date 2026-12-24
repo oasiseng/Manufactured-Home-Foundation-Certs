@@ -9,6 +9,7 @@ These examples are synthetic training and process-validation files based on recu
 - `site-tech-required.case.yaml` obvious in-person verification path
 - `accessory-structure.case.yaml` remote review with accessory wording required
 - `boxabl.case.yaml` Boxabl-specific workflow example
+- `steel-piers-on-slab.case.yaml` good underside photos, core package still missing (pairs with `public/examples/steel-piers-on-slab.md`)
 
 ## Editing rules
 

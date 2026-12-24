@@ -72,6 +72,18 @@ A full-height below-grade space with concrete or CMU walls extending from the fo
 
 ---
 
+## A Common Variation: Steel Piers on a Slab
+
+The home stands above one continuous slab on steel piers, and a masonry wall closes the perimeter. The slab is the footing for every pier. It looks like a crawl space from outside, like a slab from above, and like pier and anchor from underneath.
+
+![Steel Piers on a Slab — Cross Section](diagrams/steel-piers-on-slab.svg)
+
+**What to look for underneath:** Concrete across the whole crawl space, steel piers in rows under the chassis I-beams, and tie-downs bolted to the concrete: straps, or steel braces along and across the home.
+
+**FHA permanent foundation status:** Depends on the anchorage, the slab, and the enclosure. The closest concept in HUD's guide is C4, "Mat slab w/isolated piers." Labeled photos: [Example: steel piers on a slab](examples/steel-piers-on-slab.md).
+
+---
+
 ## Quick Comparison
 
 | Feature | Pier & Anchor | Crawl Space | Slab-on-Grade | Basement |

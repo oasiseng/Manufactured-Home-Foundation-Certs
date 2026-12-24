@@ -27,7 +27,7 @@ These items must be verified regardless of foundation type.
 
 | Item | Pass | Fail |
 | --- | --- | --- |
-| Pier material identified | Concrete block (CMU), steel jack stands, treated wood, or listed manufactured piers — material type is documented | Pier material is unidentifiable or non-standard (e.g., stacked loose bricks, untreated wood, improvised supports) |
+| Pier material identified | Concrete block (CMU), steel piers (jack stands), treated wood, or listed manufactured piers — material type is documented | Pier material is unidentifiable or non-standard (e.g., stacked loose bricks, untreated wood, improvised supports) |
 | Pier height limits | Single-stack block piers are 36 inches or less. Double-stack (interlocking) is used from 36 to 67 inches. Piers over 67 inches have engineering documentation from a registered professional engineer per 24 CFR 3285.303(d)(1)(iv). (Note: FHA PFGMH Appendix C allows prescriptive grouted/reinforced double-stack piers up to 80 inches as an alternative to engineering.) Piers above 80 inches have site-specific engineering under both HUD and FHA | Single-stack block piers exceed 36 inches; piers over 67 inches have no engineering documentation and do not meet the PFGMH prescriptive alternative; piers above 80 inches have no engineering basis |
 | Pier spacing | Consistent with manufacturer installation instructions or 24 CFR 3285.303 tables (typically 4 to 10 feet on center) | Irregular or excessive spacing with no engineering basis, or spacing clearly exceeds table maximums |
 | Pier condition | Piers are plumb, intact, and bearing fully on their footings. No visible cracking, tilt, rotation, or displacement | Piers are tilted, cracked, displaced off footings, or have visible damage |

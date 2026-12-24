@@ -23,12 +23,12 @@ This is the most common foundation type for manufactured homes in the United Sta
 **What it looks like underneath the home.** When you look under the home (through a skirting access panel or where skirting is missing), you will see:
 
 - Steel I-beams running the length of the home (the chassis or main beams). These are the original transport frame the home was built on.
-- Concrete block piers or steel jack stands placed at intervals under the I-beams. These carry the weight of the home down to the ground.
+- Concrete block piers or steel piers placed at intervals under the I-beams. These carry the weight of the home down to the ground.
 - Square concrete pads or footings under each pier, spreading the load onto the soil.
 - Steel straps wrapped over the I-beams and connected down to ground anchors (auger-type devices screwed into the soil). These resist wind uplift.
 - For multi-section (double-wide) homes, additional piers along the marriage line (where the two halves meet) and possibly along perimeter walls.
 
-**Pier types you will see.** The most common pier types are hollow-core concrete masonry blocks (CMU) stacked vertically, and pyramid-shaped steel jack stands with an adjustable rod at the top. Single-stack block piers should not exceed 36 inches in height. Block piers over 36 inches and up to 67 inches must be double-stacked (two blocks side by side in an interlocking pattern). Piers over 67 inches require engineering documentation from a registered professional engineer per 24 CFR 3285.303(d)(1)(iv). The FHA PFGMH Appendix C provides a prescriptive alternative for grouted and reinforced piers up to 80 inches (double-stacked with hollow cells filled with concrete or grout and reinforced with steel rebar), but strictly under HUD installation code, engineering is mandatory above 67 inches. Piers over 80 inches require site-specific engineering design under both HUD and FHA rules. You may also see pressure-treated wood posts or manufactured metal/concrete piers that are listed and labeled for specific load capacities.
+**Pier types you will see.** The most common pier types are hollow-core concrete masonry blocks (CMU) stacked vertically, and pyramid-shaped steel piers (also called jack stands) with an adjustable rod at the top. Single-stack block piers should not exceed 36 inches in height. Block piers over 36 inches and up to 67 inches must be double-stacked (two blocks side by side in an interlocking pattern). Piers over 67 inches require engineering documentation from a registered professional engineer per 24 CFR 3285.303(d)(1)(iv). The FHA PFGMH Appendix C provides a prescriptive alternative for grouted and reinforced piers up to 80 inches (double-stacked with hollow cells filled with concrete or grout and reinforced with steel rebar), but strictly under HUD installation code, engineering is mandatory above 67 inches. Piers over 80 inches require site-specific engineering design under both HUD and FHA rules. You may also see pressure-treated wood posts or manufactured metal/concrete piers that are listed and labeled for specific load capacities.
 
 **Anchor types you will see.** The standard anchor is an auger-type (screw-in) ground anchor — a steel shaft with a helix plate at the bottom, screwed into the soil. Steel straps connect the anchor head to the home's I-beams. In Wind Zones II and III (Gulf Coast, Atlantic Coast, Hawaii), you will also see vertical straps from the sidewall of the home down to ground anchors, in addition to the diagonal straps from the I-beams. Stabilizer plates at the anchor head reduce movement. The spacing of anchors and straps is dictated by the home manufacturer's installation instructions and the wind zone.
 
@@ -36,7 +36,7 @@ This is the most common foundation type for manufactured homes in the United Sta
 
 **What an inspector must verify for this type:**
 
-- Pier material: concrete block, steel jack stands, treated wood, or manufactured piers — and whether piers are listed/labeled if manufactured
+- Pier material: concrete block, steel piers (jack stands), treated wood, or manufactured piers — and whether piers are listed/labeled if manufactured
 - Pier height: single-stack block piers should be 36 inches or less; double-stack required above 36 inches; piers over 67 inches require engineering per 24 CFR 3285.303(d)(1)(iv) (the FHA PFGMH Appendix C allows prescriptive grouted/reinforced piers up to 80 inches as an alternative); piers over 80 inches require site-specific engineering under both HUD and FHA
 - Pier spacing: typically 4 to 10 feet on center, must be consistent with manufacturer installation instructions and 24 CFR 3285.303 Table 1, 2, or 3
 - Pier condition: plumb, no visible tilt, rotation, cracking, or displacement
